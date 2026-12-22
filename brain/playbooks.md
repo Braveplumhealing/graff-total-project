@@ -82,3 +82,9 @@ Leading from the Inside Out → claude.ai/code/artifact/d9a2c286-79cb-48fe-909f-
 The Courage to Change (🪟) → claude.ai/code/artifact/6a035b3d-fd65-4fce-9b4b-b6618eb97165 ·
 Conflict as Catalyst (🚪) → claude.ai/code/artifact/e9950744-916a-4b7a-9e3f-3a98251144ac
 (all private to Johnny unless he shares).
+
+## Adding a Johnny Bit
+1. Pick from the private collection in the vault. Johnny says yes to the exact words first.
+2. Add it, word for word, to `content/_data/bits.json` under Know, Love, Be or Serve.
+3. Never add family or marriage material, or anything marked as saved for the book.
+4. Build, run the checks, open a PR.

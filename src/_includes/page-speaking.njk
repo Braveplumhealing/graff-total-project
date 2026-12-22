@@ -15,6 +15,7 @@ layout: base.njk
 <h2>Formats &amp; Audiences</h2>
 <ul>{% for f in formats %}<li>{{ f | safe }}</li>{% endfor %}</ul>
 {% if quote %}<blockquote>{{ quote | safe }}</blockquote>{% endif %}
+{% if bit %}<figure class="bit-quote"><blockquote>&ldquo;{{ bits.pages[bit] }}&rdquo;</blockquote><figcaption>Johnny &middot; <a href="bits.html">More Johnny Bits</a></figcaption></figure>{% endif %}
 <h2>Book Johnny to Speak</h2>
 <p>{{ book_text | safe }}</p>
 <a href="contact.html" class="btn-p">Get in Touch &rarr;</a>

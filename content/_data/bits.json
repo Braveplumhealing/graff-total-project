@@ -1,0 +1,111 @@
+{
+  "_comment": "Johnny Bits: Johnny's own words, verbatim. Add only bits he has approved. 'pages' feeds the quote on each service page.",
+  "themes": [
+    {
+      "id": "know",
+      "name": "Know Thyself",
+      "lines": [
+        "A departure is the moment we leave our best self on the bench just to get some playing time in the game of life.",
+        "You will know that you are on your path when the path disappears.",
+        "If the offense arises, the offense already resides within."
+      ],
+      "pieces": [
+        {
+          "title": "Growth Spurt",
+          "paras": [
+            "It starts as restlessness. Then comes an urge to run away from the life you have worked so hard to create. You may want to hide from your own reputation, or redesign how people perceive you. You are still looking to them to tell you who you are, but something has begun to move.",
+            "You feel lost, so you start searching for someone to help. You look for a new group of humans to surround yourself with. Trusted old friendships seem to fall away. Frustration sets in, and you begin to question your entrenched habits.",
+            "Some may remark that you are having a crisis.",
+            "You are having a growth spurt."
+          ]
+        },
+        {
+          "title": "The One Who Will Tell You the Truth",
+          "paras": [
+            "Write down the names of the people closest to you. Next to each name, write one word that describes your relationship. Then circle the one person you trust to tell you the truth. That is where your awareness begins."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "name": "Love Thyself",
+      "lines": [
+        "Self-love is not a luxury. Self-love is a necessity for a strong culture.",
+        "You are worthy right now. And you don’t need anyone to hand you a permission slip to be worthy. You already are.",
+        "I am lovable even in my uselessness. Especially in my uselessness."
+      ],
+      "pieces": [
+        {
+          "title": "Asking for Help Is a Real Bugger",
+          "paras": [
+            "Take sunscreen. I don’t like the aerosol kind. It is so cold against my sun-drenched skin that my muscles spasm and knot up like an old worn rope. But sometimes the spray is all we have. So I spray it into my hand and rub it on myself, and that works just fine until I get to my back. I can’t reach my back. I have to ask someone to do it for me.",
+            "It feels like torture to ask. It is even harder to be specific: not straight from the can, please. In your hand first.",
+            "But nobody can reach their own back."
+          ]
+        },
+        {
+          "title": "Their Well Is Theirs to Tend",
+          "paras": [
+            "It is our well, and our decision to pour from it. When our well is full, we get to pour from ours into theirs, generously and by choice. That is love. But when someone who hasn’t done their own work comes begging us to quench their thirst, and we pour until our own well runs dry, no one is stronger for it. We can share from our well. We cannot tend theirs for them. Their well is theirs to tend."
+          ]
+        },
+        {
+          "title": "Burning Daylight, on Purpose",
+          "paras": [
+            "There are times when I burn daylight on purpose, not out of spite, but for my own well-being. An afternoon nap is a delicious luxury I never would have considered before. Sitting in silence with a friend, doing exactly nothing, is like a slice of heaven. Sitting by myself, I am still working on."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be",
+      "name": "Be Thyself",
+      "lines": [
+        "I know now that I wasn’t supposed to fit in. I was born to stand out.",
+        "Imagining it makes the idea real. Doing it makes it livable."
+      ],
+      "pieces": [
+        {
+          "title": "Start Small",
+          "paras": [
+            "Start small. The smallest permission you can grant yourself is to break up a routine. Take a different route to work. Arrive at a different time. Greet the people you pass with something other than your usual hello. Make it a permission that is easy to grant and easy to follow through on.",
+            "Then, before you take that new route, take it in your mind first. Picture the turn you usually skip. Picture the street you never see. Live through the permission in your mind’s eye. Then go and see it through. Imagining it makes the idea real. Doing it makes it livable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serve",
+      "name": "Serve",
+      "lines": [
+        "We give our gifts in different ways, because those are the gifts we have to give.",
+        "We do not experience an arrival. We simply remain in the practice."
+      ],
+      "pieces": [
+        {
+          "title": "A Gate That Opens From the Inside",
+          "paras": [
+            "Fences make good neighbors, the saying goes, the same way boundaries make healthy relationships. But a good fence needs a sturdy gate, one that opens easily when it needs to and when you want it to. And it opens from the inside out, not the other way around. You decide who comes in."
+          ]
+        },
+        {
+          "title": "When Gossip Overwhelms the Conversation",
+          "paras": [
+            "I have learned to listen for one thing in particular: talk about people who aren’t in the room. When gossip overwhelms a conversation, I say something like this:",
+            "“I’m noticing that we are talking about humans who aren’t here with us. They seem to be occupying space and spending our energy. Let’s move our conversation toward curiosity. What big ideas are you spending time with?”",
+            "That is the gate at work. Nobody gets thrown out of the garden. We simply choose what we are going to grow while we’re in it.",
+            "When was the last time a conversation you were in turned to someone who wasn’t in the room? What did you feel? What did you do?"
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "coaching": "You are worthy right now. And you don’t need anyone to hand you a permission slip to be worthy. You already are.",
+    "team": "Let’s move our conversation toward curiosity. What big ideas are you spending time with?",
+    "workshops": "Imagining it makes the idea real. Doing it makes it livable.",
+    "retreats": "Sitting in silence with a friend, doing exactly nothing, is like a slice of heaven.",
+    "speaking": "Leadership without authority can disrupt the status quo in a way that leadership with authority never can."
+  }
+}

@@ -1,0 +1,35 @@
+---
+layout: base.njk
+permalink: /bits.html
+title: "Johnny Bits — Brave Plum Healing"
+description: "Small pieces of what Johnny is learning: lines to carry with you, and short reflections to sit with when the timing feels right."
+---
+<div class="page-hero">
+<p class="ph-ey">In His Own Words</p>
+<h1>Johnny Bits</h1>
+<p class="ph-lead">Small pieces from the book I&rsquo;m writing. Take the ones that serve you, and leave the rest.</p>
+<ul class="bits-jump">
+{% for t in bits.themes %}<li><a href="{{ page.url }}#{{ t.id }}">{{ t.name }}</a></li>
+{% endfor %}</ul>
+</div>
+{% for t in bits.themes %}
+<section class="bits{% if loop.index0 % 2 %} bits-alt{% endif %}" id="{{ t.id }}"><div class="bits-in">
+<h2>{{ t.name }}</h2>
+<div class="bits-lines">
+{% for l in t.lines %}<blockquote>{{ l | replace("Self-love", '<span style="white-space:nowrap">Self-love</span>') | safe }}</blockquote>
+{% endfor %}</div>
+{% for p in t.pieces %}
+<article class="bits-piece">
+<h3>{{ p.title }}</h3>
+{% for g in p.paras %}<p>{{ g }}</p>
+{% endfor %}</article>
+{% endfor %}
+</div></section>
+{% endfor %}
+<section class="content"><div class="ci">
+<div class="cta-box" style="margin-top:0">
+<h2>When you&rsquo;re ready, the door&rsquo;s open</h2>
+<p>Every path here begins with a free 30-minute discovery call. No pressure, ever.</p>
+<a href="contact.html" class="btn">Book Your Discovery Call &rarr;</a>
+</div>
+</div></section>
