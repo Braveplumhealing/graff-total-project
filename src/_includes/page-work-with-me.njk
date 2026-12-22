@@ -42,6 +42,7 @@ layout: base.njk
 {% endif %}
 {% endfor %}
 {% endif %}
+{% if bit %}<figure class="bit-quote"><blockquote>&ldquo;{{ bits.pages[bit] }}&rdquo;</blockquote><figcaption>Johnny &middot; <a href="bits.html">More Johnny Bits</a></figcaption></figure>{% endif %}
 <div class="cta-box">
 <h2>{{ cta_heading | safe }}</h2>
 <p>{{ cta_body | safe }}</p>

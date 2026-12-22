@@ -6,7 +6,7 @@ warm lines. Mr Rogers keeps this current and **updates it at the end of every wo
 A lost chat window loses nothing: the thread lives here and in the repo, never in the
 conversation. His main window is the session titled **"Brave Plum Healing."***
 
-**Last updated: 2026-09-09.**
+**Last updated: 2026-12-22** (Johnny Bits only; other items as of September).
 
 ## 🌟 The North Star — "The Chair Test" (July 2027)
 Brand established · a practice of **3–5 clients/week** · online workshops live · retreats
@@ -15,6 +15,10 @@ established & well run · a **healthy, non-overwhelming** social presence · org
 Forth"** published. Full plan: `docs/BUSINESS-PLAN-2027.md`.
 
 ## 🔭 In flight now
+- **Johnny Bits** (NEW 2026-12-22) — short pieces and one-liners from the book, in Johnny's own words,
+  at `/bits.html`, plus one quote on each of five service pages. All wording lives in
+  `content/_data/bits.json`. **Johnny said yes to go live 2026-12-22.** The manuscript stays in the
+  private vault; only bits he has approved come into this repo. **↳ NEXT:** add pieces as he picks them.
 - **A Walk Around the Block** (the video show) — Ep 1 shipped; playbooks written (two-camera
   Mevo, Descript branding, show grammar); standing rule: **never filmed live**; the windy 9/1
   footage was dropped, so the next episode **starts clean**.
